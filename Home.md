@@ -1,1 +1,1 @@
-Welcome to the textura wiki!
+Welcome to the Textura wiki!
